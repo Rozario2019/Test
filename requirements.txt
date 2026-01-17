@@ -1,0 +1,7 @@
+# OpenVPN Pentester - Dependencies
+# Core functionality uses Python standard library only
+
+# Optional dependencies for enhanced features:
+# cryptography>=3.4.0  # For certificate analysis
+# pyOpenSSL>=21.0.0    # For advanced TLS testing  
+# scapy>=2.4.5         # For packet crafting
